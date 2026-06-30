@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Life Medical Centre- Patient Registration</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #5755559e;
+    margin: 0;
+    padding: 20;
+}
+form {
+    width: 600px;
+margin: 0 auto;
+border: 3px solid navy;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+h1 {
+    color: darkgreen;
+    text-align: center;
+}
+img.logo {
+    display: block;
+    margin: 0 auto 20px auto;
+    max-width: 150px;
+    height: auto;
+}
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+ .gender, .conditions {
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <!-- 1. Hospital Logo -->
+        <img src="images/hospital-logo-design.png!sw800" alt="Healthy Life Logo" class="logo">
+
+        <!-- 2. Title -->
+        <h1>Healthy Life Medical Centre - Patient Registration Form</h1>
+
+        <!-- 3. Full Name -->
+        <label for="fullname">Patient Full Name</label>
+        <input type="text" id="fullname" required>
+
+        <!-- 4. Email -->
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <!-- 5. Password -->
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+
+        <!-- 6. Date of Birth -->
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" required>
+
+        <!-- 7. Gender -->
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male" style="display:inline; font-weight:normal;">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female" style="display:inline; font-weight:normal;">Female</label>
+            
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other" style="display:inline; font-weight:normal;">Other</label>
+        </div>
+
+        <!-- 8. Medical Conditions -->
+        <label>Medical Conditions</label>
+        <div class="conditions">
+            <input type="checkbox" id="diabetes" name="conditions" value="Diabetes">
+            <label for="diabetes" style="display:inline; font-weight:normal;">Diabetes</label><br>
+            
+            <input type="checkbox" id="hypertension" name="conditions" value="Hypertension">
+            <label for="hypertension" style="display:inline; font-weight:normal;">Hypertension</label><br>
+            
+            <input type="checkbox" id="asthma" name="conditions" value="Asthma">
+            <label for="asthma" style="display:inline; font-weight:normal;">Asthma</label><br>
+            
+            <input type="checkbox" id="none" name="conditions" value="None">
+            <label for="none" style="display:inline; font-weight:normal;">None</label>
+        </div>
+
+        <!-- 9. Department -->
+        <label for="department">Department</label>
+        <select id="department" required>
+            <option value="">-- Select Department --</option>
+            <option value="General Medicine">General Medicine</option>
+            <option value="Pediatrics">Pediatrics</option>
+            <option value="Dentistry">Dentistry</option>
+            <option value="Laboratory">Laboratory</option>
+        </select>
+
+        <!-- 10. Comments -->
+        <label for="comments">Comments</label>
+        <textarea id="comments" rows="5"></textarea>
+
+        <!-- 11 & 12. Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
